@@ -1,6 +1,6 @@
 # One notebook, three student ads
 
-Future Interns · Prompt Engineering · Task 02 · Siva Ram AK
+Future Interns · Prompt Engineering · Task 02 · Santhosh Kumar A 
 
 ## Project brief
 
